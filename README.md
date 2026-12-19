@@ -7,9 +7,10 @@
 <a href="https://github.com/muhammad-fiaz/rover-kernel/issues"><img src="https://img.shields.io/github/issues/muhammad-fiaz/rover-kernel" alt="GitHub issues"></a>
 <a href="https://github.com/muhammad-fiaz/rover-kernel/pulls"><img src="https://img.shields.io/github/issues-pr/muhammad-fiaz/rover-kernel" alt="GitHub pull requests"></a>
 <a href="https://github.com/muhammad-fiaz/rover-kernel/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License"></a>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 <p align="center">
-  A modern, modular, high-performance operating system kernel implemented natively in Rust.
+ A modern, modular, high-performance operating system kernel implemented natively in Rust.
 </p>
 
 </div>
@@ -134,9 +135,9 @@ default = 0
 timeout = 0
 
 entry "Rover Kernel" {
-    kernel = \kernel.elf
-    resolution = 1024x768
-    cmdline = console=ttyS0 loglevel=debug root=/dev/ram0
+ kernel = \kernel.elf
+ resolution = 1024x768
+ cmdline = console=ttyS0 loglevel=debug root=/dev/ram0
 }
 ```
 
@@ -144,14 +145,14 @@ entry "Rover Kernel" {
 
 ```bash
 qemu-system-x86_64 \
-    -machine q35 \
-    -m 512M \
-    -cpu qemu64 \
-    -drive if=pflash,format=raw,readonly=on,file=path/to/OVMF_CODE.fd \
-    -drive format=raw,file=fat:rw:esp \
-    -serial stdio \
-    -display none \
-    -net none
+ -machine q35 \
+ -m 512M \
+ -cpu qemu64 \
+ -drive if=pflash,format=raw,readonly=on,file=path/to/OVMF_CODE.fd \
+ -drive format=raw,file=fat:rw:esp \
+ -serial stdio \
+ -display none \
+ -net none
 ```
 
 ---
@@ -177,3 +178,7 @@ The Linux kernel source code served as an architectural reference for hardware r
 ## License
 
 Rover Kernel is licensed under the [Apache License, Version 2.0](LICENSE).
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
